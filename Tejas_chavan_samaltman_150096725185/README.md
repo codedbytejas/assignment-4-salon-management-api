@@ -55,19 +55,22 @@ A scalable RESTful API built with **Node.js**, **Express.js**, and **Supabase (P
 ## 📂 Project Architecture
 
 ```plaintext
-SALON SERVICES API/
-├── config/
-│   └── supabase.js         # Supabase client setup
-├── middleware/
-│   └── authMiddleware.js   # JWT authentication verification middleware
-├── routes/
-│   ├── authRoutes.js       # User register & login routes
-│   └── salonRoutes.js      # Salon & service CRUD routes
-├── .env.example            # Environment variable template
-├── .gitignore              # Git ignore rules
-├── package.json            # Project dependencies & scripts
-├── README.md               # Project documentation
-└── server.js               # Application entry point
+assignment-4-salon-management-api/
+├── Tejas_chavan_samaltman_150096725185/
+│   ├── config/
+│   │   └── supabase.js         # Supabase client setup
+│   ├── middleware/
+│   │   └── authMiddleware.js   # JWT authentication verification middleware
+│   ├── routes/
+│   │   ├── authRoutes.js       # User register & login routes
+│   │   └── salonRoutes.js      # Salon & service CRUD routes
+│   ├── .env.example            # Environment variable template
+│   ├── .gitignore              # Git ignore rules
+│   ├── package.json            # Project dependencies & scripts
+│   ├── README.md               # Project documentation
+│   └── server.js               # Application entry point
+├── .gitignore
+└── Assignment 4.txt
 ```
 
 ---
@@ -82,10 +85,10 @@ Ensure you have the following installed:
 
 ### Installation
 
-1. **Clone the repository**:
+1. **Clone the repository and enter project directory**:
    ```bash
    git clone https://github.com/codedbytejas/assignment-4-salon-management-api.git
-   cd assignment-4-salon-management-api
+   cd assignment-4-salon-management-api/Tejas_chavan_samaltman_150096725185
    ```
 
 2. **Install dependencies**:
