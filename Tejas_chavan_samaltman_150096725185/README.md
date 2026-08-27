@@ -69,7 +69,6 @@ assignment-4-salon-management-api/
 │   ├── package.json            # Project dependencies & scripts
 │   ├── README.md               # Project documentation
 │   └── server.js               # Application entry point
-├── .gitignore
 └── Assignment 4.txt
 ```
 
